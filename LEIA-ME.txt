@@ -1,0 +1,14 @@
+AGENDA DO SALÃO — pacote para instalar em cada cliente
+
+Arquivos:
+  index.html            o app (não precisa editar)
+  config.js             EDITAR para cada salão (Firebase + e-mail da dona + nome)
+  firestore.rules       EDITAR o e-mail da dona e colar no Firebase (Firestore > Regras)
+  manifest.webmanifest  nome e cores do app instalado (opcional editar "name")
+  sw.js                 funcionamento offline e notificações (ao atualizar, subir VERSAO)
+  icons/                ícones do app
+
+Sem editar o config.js, o app abre em MODO DEMONSTRAÇÃO (sem login, dados só no aparelho)
+— bom para mostrar a clientes antes da venda.
+
+O passo a passo completo está no "Guia de instalação — App de Agenda para Salão".
